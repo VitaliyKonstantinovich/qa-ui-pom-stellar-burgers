@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+chromedriver/
+geckodriver/
+firefox/
+allure_results/
+allure_report/
